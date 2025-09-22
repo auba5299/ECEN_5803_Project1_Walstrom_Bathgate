@@ -5,11 +5,12 @@
 
 set -euo pipefail
 if [ "$#" -lt 2 ]; then
-  echo "Usage: $0 <tool> <short-title>"
+  echo "Usage: $0 <tool> <short-title> [submitter]"
   exit 1
 fi
 TOOL="$1"
 TITLE="$2"
+SUBMITTER="${3:-$(git config --get user.name || echo "") }"
 DATE=$(date +%F)
 DIR="$(dirname "$0")/../docs/ai-transcripts"
 mkdir -p "$DIR"
@@ -23,6 +24,8 @@ cat > "$FNAME" <<EOF
 
 Date: $DATE
 Tool: $TOOL
+
+Submitted by: $SUBMITTER
 
 Prompt (verbatim):
 

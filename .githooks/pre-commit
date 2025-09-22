@@ -16,7 +16,8 @@ fi
 
 # Patterns considered "code changes" that should have transcripts
 code_pattern='\.(c|h|s|S|asm|cpp|py)$'
-important_path_pattern='^(drivers/|src/|main.c|stm32)'
+# Only flag module-related paths (modules/, ModuleN/, src/, drivers/, main.c)
+important_path_pattern='^((modules/)|(Module[0-9]+/)|(src/)|(drivers/)|main.c)'
 
 has_code_changes=0
 while IFS= read -r file; do
