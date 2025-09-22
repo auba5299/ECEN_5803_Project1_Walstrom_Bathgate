@@ -1,0 +1,16 @@
+solution:
+  created-by: uv2csolution@1.6.0
+  created-for: CMSIS-Toolbox@2.7.0
+  compiler: AC6
+  target-types:
+    - type: Target_1
+      device: STM32F401RETx
+      optimize: debug
+      target-set:
+        - set:
+          images:
+            - project-context: AsmLab
+          debugger:
+            name: ST-Link@Arm-Debugger
+  projects:
+    - project: AsmLab.cproject.yml

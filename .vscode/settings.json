@@ -1,0 +1,6 @@
+{
+    "debug.hideSlowPreLaunchWarning": true,
+    "clangd.arguments": [
+        "--compile-commands-dir=/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/out/AsmLab/Target_1"
+    ]
+}

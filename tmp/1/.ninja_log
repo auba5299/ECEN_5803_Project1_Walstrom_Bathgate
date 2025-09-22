@@ -1,0 +1,46 @@
+# ninja log v6
+1	136	1757902235303240340	CMakeFiles/Group_drivers.dir/Users/audreywalstrom/Desktop/Embedded_systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/drivers/comparator.o	ef9df0cc54474279
+1	137	1757902235303446589	CMakeFiles/Group_drivers.dir/Users/audreywalstrom/Desktop/Embedded_systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/drivers/i2c.o	9211835f520887ee
+3	137	1757902235305337833	CMakeFiles/Group_drivers.dir/Users/audreywalstrom/Desktop/Embedded_systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/drivers/timer.o	3743654e1f23c368
+1	145	1757902235302687008	CMakeFiles/Group_src.dir/Users/audreywalstrom/Desktop/Embedded_systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/src/main.o	81e4932ba81af0b1
+2	147	1757902235303861171	CMakeFiles/Group_drivers.dir/Users/audreywalstrom/Desktop/Embedded_systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/drivers/stm32f4xx_gpio.o	6043965576c105d6
+4	147	1757902235305849040	CMakeFiles/Group_drivers.dir/Users/audreywalstrom/Desktop/Embedded_systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/drivers/uart.o	676c55241b6b0d4b
+3	158	1757902235304645877	CMakeFiles/Group_drivers.dir/Users/audreywalstrom/Desktop/Embedded_systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/drivers/stm32f4xx_usart.o	42939790feb204f0
+2	167	1757902235303598338	CMakeFiles/Group_drivers.dir/Users/audreywalstrom/Desktop/Embedded_systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/drivers/stm32f4xx_adc.o	609dc9c3a68c0756
+2	167	1757902235304283086	CMakeFiles/Group_drivers.dir/Users/audreywalstrom/Desktop/Embedded_systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/drivers/stm32f4xx_i2c.o	6c110d4a259d001c
+1	171	1757902235303348756	CMakeFiles/Group_drivers.dir/Users/audreywalstrom/Desktop/Embedded_systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/drivers/gpio.o	ad2e8608b078d288
+2	176	1757902235304491169	CMakeFiles/Group_drivers.dir/Users/audreywalstrom/Desktop/Embedded_systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/drivers/stm32f4xx_rcc.o	a8d51c062bd3e6e5
+1	208	1757902235303096590	CMakeFiles/Group_drivers.dir/Users/audreywalstrom/Desktop/Embedded_systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/drivers/adc.o	145a05adc19f56da
+137	218	1757902235439239274	CMakeFiles/Keil_Device_Startup_2_6_3.dir/Users/audreywalstrom/Desktop/Embedded_systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/RTE/Device/STM32F401RETx/system_stm32f4xx.o	7c112a0e8bf3c278
+137	250	1757902235438874400	CMakeFiles/Keil_Device_Startup_2_6_3.dir/Users/audreywalstrom/Desktop/Embedded_systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/RTE/Device/STM32F401RETx/startup_stm32f401xe.o	9e378216776a6f52
+250	343	1757902235552281366	/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/out/AsmLab/Target_1/AsmLab.axf	469b6d52f1c7e210
+1	15	1757902235665584248	CMakeFiles/database	9ab83a6589cc0048
+1	15	1757902235665584248	/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/1/CMakeFiles/database	9ab83a6589cc0048
+1	15	1757902242868890977	CMakeFiles/database	9ab83a6589cc0048
+1	15	1757902242868890977	/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/1/CMakeFiles/database	9ab83a6589cc0048
+0	16	1757902372580982420	CMakeFiles/database	9ab83a6589cc0048
+0	16	1757902372580982420	/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/1/CMakeFiles/database	9ab83a6589cc0048
+0	14	1757902475455657502	CMakeFiles/database	9ab83a6589cc0048
+0	14	1757902475455657502	/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/1/CMakeFiles/database	9ab83a6589cc0048
+2	15	1757904453682394685	CMakeFiles/database	9ab83a6589cc0048
+2	15	1757904453682394685	/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/1/CMakeFiles/database	9ab83a6589cc0048
+2	18	1757905040137493890	CMakeFiles/database	9ab83a6589cc0048
+2	18	1757905040137493890	/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/1/CMakeFiles/database	9ab83a6589cc0048
+0	16	1757906754242677313	CMakeFiles/database	9ab83a6589cc0048
+0	16	1757906754242677313	/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/1/CMakeFiles/database	9ab83a6589cc0048
+0	17	1757906847218786763	CMakeFiles/database	9ab83a6589cc0048
+0	17	1757906847218786763	/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/1/CMakeFiles/database	9ab83a6589cc0048
+0	16	1757907066335494264	CMakeFiles/database	9ab83a6589cc0048
+0	16	1757907066335494264	/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/1/CMakeFiles/database	9ab83a6589cc0048
+0	15	1757910162101987302	CMakeFiles/database	9ab83a6589cc0048
+0	15	1757910162101987302	/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/1/CMakeFiles/database	9ab83a6589cc0048
+5	23	1757914028064657109	CMakeFiles/database	9ab83a6589cc0048
+5	23	1757914028064657109	/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/1/CMakeFiles/database	9ab83a6589cc0048
+3	21	1757986238091869574	CMakeFiles/database	9ab83a6589cc0048
+3	21	1757986238091869574	/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/1/CMakeFiles/database	9ab83a6589cc0048
+5	21	1758568615162955118	CMakeFiles/database	9ab83a6589cc0048
+5	21	1758568615162955118	/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/1/CMakeFiles/database	9ab83a6589cc0048
+1	14	1758570392649254970	CMakeFiles/database	9ab83a6589cc0048
+1	14	1758570392649254970	/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/1/CMakeFiles/database	9ab83a6589cc0048
+0	13	1758570418595598047	CMakeFiles/database	9ab83a6589cc0048
+0	13	1758570418595598047	/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/1/CMakeFiles/database	9ab83a6589cc0048

@@ -1,0 +1,242 @@
+build:
+  generated-by: csolution version 2.11.0
+  solution: ../../../AsmLab.csolution.yml
+  project: ../../../AsmLab.cproject.yml
+  context: AsmLab+Target_1
+  compiler: AC6
+  device: STMicroelectronics::STM32F401RETx
+  device-pack: Keil::STM32F4xx_DFP@2.17.1
+  device-books:
+    - name: ${CMSIS_PACK_ROOT}/Keil/STM32F4xx_DFP/2.17.1/Documentation/DM00102166.pdf
+      title: STM32F401xD/401xE Data Sheet
+    - name: ${CMSIS_PACK_ROOT}/Keil/STM32F4xx_DFP/2.17.1/Documentation/DM00096844.pdf
+      title: STM32F401xB/C/D/E Reference Manual
+    - name: ${CMSIS_PACK_ROOT}/Keil/STM32F4xx_DFP/2.17.1/Documentation/DM00095523.pdf
+      title: STM32F401xB/C/D/E Errata Sheet
+    - name: ${CMSIS_PACK_ROOT}/Keil/STM32F4xx_DFP/2.17.1/Documentation/dui0553a_cortex_m4_dgug.pdf
+      title: Cortex-M4 Generic User Guide
+    - name: ${CMSIS_PACK_ROOT}/Keil/STM32F4xx_DFP/2.17.1/Documentation/DM00105879.pdf
+      title: STM32F4xx HAL Drivers
+    - name: ${CMSIS_PACK_ROOT}/Keil/STM32F4xx_DFP/2.17.1/Documentation/DM00104712.pdf
+      title: STM32CubeMX User Manual
+  dbgconf:
+    - file: ../../../.cmsis/AsmLab+Target_1.dbgconf
+      version: 0.0.0
+  processor:
+    endian: little
+    fpu: sp
+    core: Cortex-M4
+  packs:
+    - pack: ARM::CMSIS@5.9.0
+      path: ${CMSIS_PACK_ROOT}/ARM/CMSIS/5.9.0
+    - pack: Keil::STM32F4xx_DFP@2.17.1
+      path: ${CMSIS_PACK_ROOT}/Keil/STM32F4xx_DFP/2.17.1
+  optimize: debug
+  debug: on
+  misc:
+    ASM:
+      - -masm=auto
+    C:
+      - -std=c99
+      - -fno-rtti
+      - -funsigned-char
+      - -fshort-enums
+      - -fshort-wchar
+      - -ffunction-sections
+      - -Wno-packed
+      - -Wno-missing-variable-declarations
+      - -Wno-missing-prototypes
+      - -Wno-missing-noreturn
+      - -Wno-sign-conversion
+      - -Wno-nonportable-include-path
+      - -Wno-reserved-id-macro
+      - -Wno-unused-macros
+      - -Wno-documentation-unknown-command
+      - -Wno-documentation
+      - -Wno-license-management
+      - -Wno-parentheses-equality
+    CPP:
+      - -xc++
+      - -std=c++03
+      - -fno-exceptions
+      - -fno-rtti
+      - -funsigned-char
+      - -fshort-enums
+      - -fshort-wchar
+      - -ffunction-sections
+      - -Wno-packed
+      - -Wno-missing-variable-declarations
+      - -Wno-missing-prototypes
+      - -Wno-missing-noreturn
+      - -Wno-sign-conversion
+      - -Wno-nonportable-include-path
+      - -Wno-reserved-id-macro
+      - -Wno-unused-macros
+      - -Wno-documentation-unknown-command
+      - -Wno-documentation
+      - -Wno-license-management
+      - -Wno-parentheses-equality
+    Link:
+      - --map
+      - --load_addr_map_info
+      - --xref
+      - --callgraph
+      - --symbols
+      - --info sizes
+      - --info totals
+      - --info unused
+      - --info veneers
+      - --strict
+      - --summary_stderr
+      - --info summarysizes
+  define:
+    - STM32F401xE
+    - _RTE_
+  define-asm:
+    - STM32F401xE
+    - _RTE_
+  add-path:
+    - ../../../drivers
+    - ../../../RTE/_Target_1
+    - ${CMSIS_PACK_ROOT}/ARM/CMSIS/5.9.0/CMSIS/Core/Include
+    - ${CMSIS_PACK_ROOT}/Keil/STM32F4xx_DFP/2.17.1/Drivers/CMSIS/Device/ST/STM32F4xx/Include
+  add-path-asm:
+    - ../../../RTE/_Target_1
+    - ${CMSIS_PACK_ROOT}/ARM/CMSIS/5.9.0/CMSIS/Core/Include
+    - ${CMSIS_PACK_ROOT}/Keil/STM32F4xx_DFP/2.17.1/Drivers/CMSIS/Device/ST/STM32F4xx/Include
+  output-dirs:
+    intdir: ../../../tmp
+    outdir: .
+    rtedir: ../../../RTE
+  output:
+    - type: elf
+      file: AsmLab.axf
+  components:
+    - component: ARM::CMSIS:CORE@5.6.0
+      condition: ARMv6_7_8-M Device
+      from-pack: ARM::CMSIS@5.9.0
+      selected-by: ARM::CMSIS:CORE
+      files:
+        - file: ${CMSIS_PACK_ROOT}/ARM/CMSIS/5.9.0/CMSIS/Core/Include
+          category: include
+          version: 5.6.0
+        - file: ${CMSIS_PACK_ROOT}/ARM/CMSIS/5.9.0/CMSIS/Core/Include/tz_context.h
+          category: header
+          version: 5.6.0
+        - file: ${CMSIS_PACK_ROOT}/ARM/CMSIS/5.9.0/CMSIS/Core/Template/ARMv8-M/main_s.c
+          category: sourceC
+          attr: template
+          version: 1.1.1
+          select: Secure mode 'main' module for ARMv8-M
+        - file: ${CMSIS_PACK_ROOT}/ARM/CMSIS/5.9.0/CMSIS/Core/Template/ARMv8-M/tz_context.c
+          category: sourceC
+          attr: template
+          version: 1.1.1
+          select: RTOS Context Management (TrustZone for ARMv8-M)
+        - file: ${CMSIS_PACK_ROOT}/ARM/CMSIS/5.9.0/CMSIS/Documentation/Core/html/index.html
+          category: doc
+          version: 5.6.0
+    - component: Keil::Device:Startup@2.6.3
+      condition: STM32F4 CMSIS
+      from-pack: Keil::STM32F4xx_DFP@2.17.1
+      selected-by: Keil::Device:Startup
+      files:
+        - file: ${CMSIS_PACK_ROOT}/Keil/STM32F4xx_DFP/2.17.1/Drivers/CMSIS/Device/ST/STM32F4xx/Include
+          category: include
+          version: 2.6.3
+        - file: ${CMSIS_PACK_ROOT}/Keil/STM32F4xx_DFP/2.17.1/Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h
+          category: header
+          version: 2.6.3
+        - file: ${CMSIS_PACK_ROOT}/Keil/STM32F4xx_DFP/2.17.1/MDK/Device/Source/ARM/STM32F401xx_OPT.s
+          category: source
+          attr: template
+          version: 2.6.3
+          select: Flash Option Bytes
+        - file: ${CMSIS_PACK_ROOT}/Keil/STM32F4xx_DFP/2.17.1/MDK/Device/Source/ARM/STM32F4xx_OTP.s
+          category: source
+          attr: template
+          version: 2.6.3
+          select: Flash One-Time programmable Bytes
+        - file: ../../../RTE/Device/STM32F401RETx/startup_stm32f401xe.s
+          category: source
+          attr: config
+          version: 2.6.8
+          base: ../../../RTE/Device/STM32F401RETx/startup_stm32f401xe.s.base@2.6.2
+          update: ../../../RTE/Device/STM32F401RETx/startup_stm32f401xe.s.update@2.6.8
+          status: update suggested
+        - file: ../../../RTE/Device/STM32F401RETx/system_stm32f4xx.c
+          category: source
+          attr: config
+          version: 2.6.8
+          base: ../../../RTE/Device/STM32F401RETx/system_stm32f4xx.c.base@2.6.2
+          update: ../../../RTE/Device/STM32F401RETx/system_stm32f4xx.c.update@2.6.8
+          status: update suggested
+  linker:
+    script: ../../../AsmLab_Target_1.sct
+  groups:
+    - group: src
+      files:
+        - file: ../../../src/main.c
+          category: sourceC
+    - group: drivers
+      files:
+        - file: ../../../drivers/adc.c
+          category: sourceC
+        - file: ../../../drivers/adc.h
+          category: header
+        - file: ../../../drivers/comparator.c
+          category: sourceC
+        - file: ../../../drivers/comparator.h
+          category: header
+        - file: ../../../drivers/gpio.c
+          category: sourceC
+        - file: ../../../drivers/gpio.h
+          category: header
+        - file: ../../../drivers/i2c.c
+          category: sourceC
+        - file: ../../../drivers/i2c.h
+          category: header
+        - file: ../../../drivers/platform.h
+          category: header
+        - file: ../../../drivers/stm32f4xx_adc.c
+          category: sourceC
+        - file: ../../../drivers/stm32f4xx_adc.h
+          category: header
+        - file: ../../../drivers/stm32f4xx_gpio.c
+          category: sourceC
+        - file: ../../../drivers/stm32f4xx_gpio.h
+          category: header
+        - file: ../../../drivers/stm32f4xx_i2c.c
+          category: sourceC
+        - file: ../../../drivers/stm32f4xx_i2c.h
+          category: header
+        - file: ../../../drivers/stm32f4xx_rcc.c
+          category: sourceC
+        - file: ../../../drivers/stm32f4xx_rcc.h
+          category: header
+        - file: ../../../drivers/stm32f4xx_usart.c
+          category: sourceC
+        - file: ../../../drivers/stm32f4xx_usart.h
+          category: header
+        - file: ../../../drivers/timer.c
+          category: sourceC
+        - file: ../../../drivers/timer.h
+          category: header
+        - file: ../../../drivers/uart.c
+          category: sourceC
+        - file: ../../../drivers/uart.h
+          category: header
+  constructed-files:
+    - file: ../../../RTE/_Target_1/RTE_Components.h
+      category: header
+  licenses:
+    - license: <unknown>
+      packs:
+        - pack: ARM::CMSIS@5.9.0
+      components:
+        - component: ARM::CMSIS:CORE@5.6.0
+    - license: <unknown>
+      packs:
+        - pack: Keil::STM32F4xx_DFP@2.17.1
+      components:
+        - component: Keil::Device:Startup@2.6.3

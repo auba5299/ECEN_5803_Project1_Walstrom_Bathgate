@@ -1,0 +1,52 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/CMakeFiles/AsmLab+Target_1"
+		},
+		{
+			"file" : "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/CMakeFiles/AsmLab+Target_1.rule"
+		},
+		{
+			"file" : "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/CMakeFiles/AsmLab+Target_1-complete.rule"
+		},
+		{
+			"file" : "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-build.rule"
+		},
+		{
+			"file" : "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-configure.rule"
+		},
+		{
+			"file" : "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-database.rule"
+		},
+		{
+			"file" : "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-download.rule"
+		},
+		{
+			"file" : "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-executes.rule"
+		},
+		{
+			"file" : "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-install.rule"
+		},
+		{
+			"file" : "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-mkdir.rule"
+		},
+		{
+			"file" : "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-patch.rule"
+		},
+		{
+			"file" : "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-test.rule"
+		},
+		{
+			"file" : "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"AsmLab+Target_1"
+		],
+		"name" : "AsmLab+Target_1"
+	}
+}

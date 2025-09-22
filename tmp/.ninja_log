@@ -1,0 +1,28 @@
+# ninja log v6
+16	28	1757902234252962245	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-download	196037293f7fdb6d
+51	60	1757910162118073179	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-install	57a33c0616a1db96
+51	60	1757910162118073179	/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-install	57a33c0616a1db96
+28	42	1757902234266083952	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-update	f06278ec6195cb33
+16	28	1757902234252962245	/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-download	196037293f7fdb6d
+55	1061	1757902235285169023	/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-configure	dbf530fa11851284
+42	55	1757902234279138827	/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-patch	880fd92ab73cf081
+74	96	1757910162161728000	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-done	b4539bb3da9330d4
+1	15	1757902234240064745	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-mkdir	edbbe2d23561f82e
+0	19	1757910162067020708	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-build	96f24412dafa1751
+0	19	1757910162067020708	/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/out/AsmLab/Target_1/AsmLab.axf	96f24412dafa1751
+0	19	1757910162067020708	/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-build	96f24412dafa1751
+28	42	1757902234266083952	/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-update	f06278ec6195cb33
+74	96	1757910162161728000	CMakeFiles/AsmLab+Target_1-complete	b4539bb3da9330d4
+1421	1438	1757902235662612383	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-executes	a8343f8e36934174
+0	31	1758570392633792090	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-database	cb95a396680393d
+55	1061	1757902235285169023	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-configure	dbf530fa11851284
+60	74	1757910162140429000	/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-test	7ee11eb94c709b5f
+74	96	1757910162161728000	/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-done	b4539bb3da9330d4
+0	31	1758570392633792090	/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-database	cb95a396680393d
+42	55	1757902234279138827	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-patch	880fd92ab73cf081
+1	15	1757902234240064745	/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-mkdir	edbbe2d23561f82e
+74	96	1757910162161728000	/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/CMakeFiles/AsmLab+Target_1-complete	b4539bb3da9330d4
+60	74	1757910162140429000	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-test	7ee11eb94c709b5f
+1421	1438	1757902235662612383	/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-executes	a8343f8e36934174
+0	29	1758570418580826163	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-database	cb95a396680393d
+0	29	1758570418580826163	/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-database	cb95a396680393d
