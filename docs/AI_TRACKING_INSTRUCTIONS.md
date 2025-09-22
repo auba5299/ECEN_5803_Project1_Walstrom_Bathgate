@@ -1,4 +1,14 @@
+# Source prompts
+
+The following verbatim prompt (from `docs/ai-transcripts/2025-09-22-chatgpt-add-template.md`) was used to generate this instruction file:
+
+"Help me add a logging template to COMMAND_TRACKING.md that tracks AI prompts and responses for academic submission."
+
+See the full transcript at: `docs/ai-transcripts/2025-09-22-chatgpt-add-template.md`
+
 # AI Usage & Transcript Instructions
+
+//This is GPT-5 mini generated.  
 
 This short guide explains the minimal workflow to satisfy the course requirement to save AI prompts and responses when they are used for project work (Module 1, Module 2, etc.). Save transcripts in `docs/ai-transcripts/` and reference them from `COMMAND_TRACKING.md`.
 
