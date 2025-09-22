@@ -306,3 +306,13 @@ Minimal guidance for use
 - Always paste the full prompt and full response if the instructor specifically requests verbatim content.
 - Otherwise include a verbatim prompt, a short summary of the response, and a clear note about what was copied verbatim vs adapted.
 - Cite the tool and date in your submission (e.g., "AI assistance: ChatGPT, 2025-09-22").
+
+Required checklist for each AI transcript
+- [ ] Verbatim prompt saved in `docs/ai-transcripts/` (full text of what you typed to the AI)
+- [ ] Verbatim response saved in `docs/ai-transcripts/` (full text from the AI) or note that response is summarized if instructor allows
+- [ ] File named: `YYYY-MM-DD-<tool>-<short-title>.md` (e.g., `2025-09-22-chatgpt-add-template.md`)
+- [ ] Files changed list and short explanation of how the AI output was used
+- [ ] Academic note: permission/citation statement if required by instructor
+
+Mandatory policy note
+- If your instructor requires verbatim prompts and responses, save both in `docs/ai-transcripts/` and reference the transcript file in `COMMAND_TRACKING.md`. Failure to include verbatim prompts when requested may violate course policy.
