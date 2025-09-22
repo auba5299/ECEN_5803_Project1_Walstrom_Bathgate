@@ -1,0 +1,260 @@
+# ECEN 5803 Project 1 - Command Tracking Log
+**Student:** Audrey Walstrom & Bathgate  
+**Date Started:** September 22, 2025  
+**Project:** STM32F401 Embedded Systems Assembly Lab  
+
+---
+
+## Repository Management Commands
+
+### Initial Setup & Structure Fix
+```bash
+# Check current directory structure
+ls -la
+
+# Examine nested directory issue
+ls -la ECEN_5803_Project1_Walstrom_Bathgate/
+
+# Compare file timestamps between root and nested directories
+ls -la main.c ECEN_5803_Project1_Walstrom_Bathgate/main.c
+
+# Fix nested directory structure using rsync (preserve newer files)
+rsync -av --exclude='.git' "ECEN_5803_Project1_Walstrom_Bathgate/" . --backup --backup-dir=backup_nested
+
+# Remove the problematic nested directory
+rm -rf "ECEN_5803_Project1_Walstrom_Bathgate"
+
+# Clean up backup files
+rm -rf backup_nested
+```
+
+### Git Repository Cleanup
+```bash
+# Check git status before cleanup
+git status
+
+# Stage all changes including deletions
+git add -A
+
+# Check what's staged for commit
+git status
+
+# Commit the structural fixes
+git commit -m "Fix nested directory structure - remove duplicate ECEN_5803_Project1_Walstrom_Bathgate folder"
+
+# Push changes to GitHub
+git push origin main
+
+# Verify clean state
+git status
+```
+
+---
+
+## Build & Development Commands
+
+### Project Build Commands
+```bash
+# Module 1: String Processing and Square Root Approximation
+# Build current project
+cbuild AsmLab.cproject.yml
+
+# Clean build artifacts
+rm -rf Objects/ out/ tmp/
+
+# Build using cmake (if STMCubeIDE)
+cmake --build tmp/
+
+# Check build outputs
+ls -la Objects/
+ls -la out/
+
+# Module 1 started: September 22, 2025
+# Working on assembly vs C comparison and sqrt approximation
+```
+
+### Debugging & Flash Commands
+```bash
+# TODO: Add debugging commands as you use them
+# Examples might include:
+# openocd -f board/st_nucleo_f4.cfg
+# arm-none-eabi-gdb
+# st-flash write AsmLab.bin 0x8000000
+```
+
+---
+
+## File Operations & Analysis
+
+### Code Analysis
+```bash
+# TODO: Add commands for code analysis
+# Examples might include:
+# grep -r "function_name" drivers/
+# find . -name "*.c" -exec grep -l "pattern" {} \;
+# objdump -d Objects/main.o
+```
+
+### File Management
+```bash
+# List project structure
+find . -type f -name "*.c" -o -name "*.h" | head -20
+
+# Check file sizes
+ls -lah Objects/
+ls -lah out/
+```
+
+---
+
+## Hardware Interface Commands
+
+### Serial Communication
+```bash
+# TODO: Add serial commands as you use them
+# Examples might include:
+# screen /dev/tty.usbmodem* 115200
+# minicom -D /dev/ttyACM0 -b 115200
+# picocom /dev/ttyUSB0 -b 115200
+```
+
+### Hardware Discovery
+```bash
+# TODO: Add hardware detection commands
+# Examples might include:
+# lsusb (Linux) or system_profiler SPUSBDataType (macOS)
+# ls /dev/tty*
+# dmesg | grep -i usb
+```
+
+---
+
+## Documentation & Analysis Commands
+
+### Code Documentation
+```bash
+# Generate file tree for documentation
+tree -I 'Objects|tmp|out|.git' --dirsfirst
+
+# Count lines of code
+find . -name "*.c" -o -name "*.h" | xargs wc -l
+
+# Find TODO comments
+grep -r "TODO\|FIXME\|HACK" --include="*.c" --include="*.h" .
+```
+
+### Project Statistics
+```bash
+# Show commit history
+git log --oneline -10
+
+# Show project file counts
+find . -name "*.c" | wc -l
+find . -name "*.h" | wc -l
+find . -name "*.s" | wc -l
+```
+
+---
+
+## Troubleshooting Commands
+
+### Permission & Access Issues
+```bash
+# TODO: Add troubleshooting commands as needed
+# Examples might include:
+# sudo chmod 666 /dev/ttyACM0
+# sudo usermod -a -G dialout $USER
+```
+
+### Build Issues
+```bash
+# TODO: Add build troubleshooting commands
+# Examples might include:
+# make clean && make
+# rm -rf tmp/ && cbuild
+```
+
+---
+
+## Module 1: Assembly vs C Programming (Sept 22, 2025)
+
+### Current Status: In Progress
+- ✅ Repository structure cleaned up
+- ✅ String processing assembly functions implemented
+- 🔄 Working on square root approximation algorithm
+- ⏳ Need to implement C versions for comparison
+- ⏳ Need to analyze memory usage differences
+
+### Module 1 Commands Used
+```bash
+# Examine current main.c implementation
+cat main.c
+
+# Check project structure for drivers
+ls -la drivers/
+
+# Look at existing assembly functions
+grep -A 10 "__attribute__((naked))" main.c
+
+# TODO: Implement sqrt approximation
+# TODO: Create C versions of string functions
+# TODO: Compare memory usage (.map file analysis)
+```
+
+### Module 1 Technical Notes
+- Assembly functions use naked attribute to avoid compiler prologue/epilogue
+- String copy function uses LDRB/STRB for byte operations
+- Capitalize function converts lowercase to uppercase (ASCII manipulation)
+- Need to implement bisection method for square root approximation
+
+---
+
+## Notes & Observations
+
+### Command Learning Points
+- **rsync**: Powerful tool for syncing directories while preserving file attributes and creating backups
+- **git add -A**: Stages all changes including deletions, better than `git add .` for structural changes
+- **tree command**: Excellent for visualizing project structure in documentation
+- **find with multiple file types**: Using `-name "*.c" -o -name "*.h"` for multiple extensions
+
+### Project-Specific Insights
+- Initial project had nested directory structure that needed cleanup
+- Build system uses cbuild/cmake combination
+- Multiple output directories: Objects/, out/, tmp/
+- Clangd integration for IDE support
+
+### Issues Resolved
+1. **Nested Directory Structure** (Sept 22, 2025)
+   - Problem: Duplicate project folder inside itself
+   - Solution: Used rsync to merge content, then removed nested structure
+   - Commands: `rsync -av --exclude='.git'` followed by `rm -rf`
+
+---
+
+## Command Reference Quick Guide
+
+### Most Used Commands
+```bash
+git status              # Check repository state
+git add -A             # Stage all changes
+git commit -m "msg"    # Commit with message
+git push origin main   # Push to remote
+ls -la                 # List files with details
+find . -name "pattern" # Find files by pattern
+```
+
+### Emergency Commands
+```bash
+git restore --staged .  # Unstage all files
+git restore .          # Discard all changes
+git reset --hard HEAD  # Reset to last commit (DANGER!)
+```
+
+---
+
+**Last Updated:** September 22, 2025  
+**Next Update:** [Add date when you add more commands]
+
+---
+
+*Note: This document will be updated throughout the project as new commands are used. Each significant command or workflow will be documented with context and purpose.*
