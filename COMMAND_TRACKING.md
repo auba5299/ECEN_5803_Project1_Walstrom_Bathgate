@@ -5,6 +5,10 @@
 
 ---
 
+Submitted by: Audrey Walstrom
+
+---
+
 ## Repository Management Commands
 
 ### Initial Setup & Structure Fix

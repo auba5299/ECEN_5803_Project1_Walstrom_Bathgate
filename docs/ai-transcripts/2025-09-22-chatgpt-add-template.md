@@ -3,6 +3,8 @@
 Date: 2025-09-22
 Tool: ChatGPT (OpenAI)
 
+Submitted by: Audrey Walstrom
+
 Prompt (verbatim):
 
 "Help me add a logging template to COMMAND_TRACKING.md that tracks AI prompts and responses for academic submission."
