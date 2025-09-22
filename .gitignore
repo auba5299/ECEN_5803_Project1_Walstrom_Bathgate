@@ -1,0 +1,18 @@
+# Build outputs
+/Objects/
+/out/
+/tmp/
+
+# Keil/ARM build caches
+/out/AsmLab/Target_1/.cache/
+
+# IDE/editor
+.vscode/
+.DS_Store
+
+# Generated project files
+CMakeCache.txt
+compile_commands.json
+
+# Logs
+*.log
