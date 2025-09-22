@@ -1,7 +1,7 @@
-/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/1/CMakeFiles/database.dir
-/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/1/CMakeFiles/AsmLab+Target_1.dir
-/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/1/CMakeFiles/Group_src.dir
-/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/1/CMakeFiles/Group_drivers.dir
-/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/1/CMakeFiles/Keil_Device_Startup_2_6_3.dir
-/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/1/CMakeFiles/edit_cache.dir
-/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/1/CMakeFiles/rebuild_cache.dir
+/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/1/CMakeFiles/database.dir
+/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/1/CMakeFiles/AsmLab+Target_1.dir
+/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/1/CMakeFiles/Group_src.dir
+/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/1/CMakeFiles/Group_drivers.dir
+/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/1/CMakeFiles/Keil_Device_Startup_2_6_3.dir
+/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/1/CMakeFiles/edit_cache.dir
+/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/1/CMakeFiles/rebuild_cache.dir

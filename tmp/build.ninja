@@ -34,7 +34,7 @@ include CMakeFiles/rules.ninja
 #############################################
 # Logical path to working directory; prefix for absolute paths.
 
-cmake_ninja_workdir = /Users/audreywalstrom/Desktop/Embedded$ systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/
+cmake_ninja_workdir = /Users/audreywalstrom/Desktop/Embedded$ systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/
 
 #############################################
 # Utility command for database
@@ -45,13 +45,13 @@ build database: phony AsmLab+Target_1-database
 #############################################
 # Utility command for AsmLab+Target_1
 
-build AsmLab+Target_1: phony CMakeFiles/AsmLab+Target_1 CMakeFiles/AsmLab+Target_1-complete AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-done AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-build /Users/audreywalstrom/Desktop/Embedded$ systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/out/AsmLab/Target_1/AsmLab.axf AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-configure AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-database AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-download AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-executes AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-install AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-mkdir AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-patch AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-test AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-update AsmLab+Target_1-build AsmLab+Target_1-configure AsmLab+Target_1-database AsmLab+Target_1-executes
+build AsmLab+Target_1: phony CMakeFiles/AsmLab+Target_1 CMakeFiles/AsmLab+Target_1-complete AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-done AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-build /Users/audreywalstrom/Desktop/Embedded$ systems/ECEN_5803_Project1_Walstrom_Bathgate/out/AsmLab/Target_1/AsmLab.axf AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-configure AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-database AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-download AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-executes AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-install AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-mkdir AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-patch AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-test AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-update AsmLab+Target_1-build AsmLab+Target_1-configure AsmLab+Target_1-database AsmLab+Target_1-executes
 
 
 #############################################
 # Utility command for AsmLab+Target_1-build
 
-build AsmLab+Target_1-build: phony CMakeFiles/AsmLab+Target_1-build AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-build /Users/audreywalstrom/Desktop/Embedded$ systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/out/AsmLab/Target_1/AsmLab.axf AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-configure AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-patch AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-update AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-download AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-mkdir AsmLab+Target_1-configure
+build AsmLab+Target_1-build: phony CMakeFiles/AsmLab+Target_1-build AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-build /Users/audreywalstrom/Desktop/Embedded$ systems/ECEN_5803_Project1_Walstrom_Bathgate/out/AsmLab/Target_1/AsmLab.axf AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-configure AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-patch AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-update AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-download AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-mkdir AsmLab+Target_1-configure
 
 
 #############################################
@@ -63,7 +63,7 @@ build AsmLab+Target_1-configure: phony CMakeFiles/AsmLab+Target_1-configure AsmL
 #############################################
 # Utility command for AsmLab+Target_1-executes
 
-build AsmLab+Target_1-executes: phony CMakeFiles/AsmLab+Target_1-executes AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-executes AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-build /Users/audreywalstrom/Desktop/Embedded$ systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/out/AsmLab/Target_1/AsmLab.axf AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-configure AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-patch AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-update AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-download AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-mkdir AsmLab+Target_1-build
+build AsmLab+Target_1-executes: phony CMakeFiles/AsmLab+Target_1-executes AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-executes AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-build /Users/audreywalstrom/Desktop/Embedded$ systems/ECEN_5803_Project1_Walstrom_Bathgate/out/AsmLab/Target_1/AsmLab.axf AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-configure AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-patch AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-update AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-download AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-mkdir AsmLab+Target_1-build
 
 
 #############################################
@@ -76,7 +76,7 @@ build AsmLab+Target_1-database: phony CMakeFiles/AsmLab+Target_1-database AsmLab
 # Utility command for edit_cache
 
 build CMakeFiles/edit_cache.util: CUSTOM_COMMAND
-  COMMAND = cd "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/ccmake -S"/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp" -B"/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp"
+  COMMAND = cd "/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/ccmake -S"/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp" -B"/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp"
   DESC = Running CMake cache editor...
   pool = console
   restat = 1
@@ -88,7 +88,7 @@ build edit_cache: phony CMakeFiles/edit_cache.util
 # Utility command for rebuild_cache
 
 build CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
-  COMMAND = cd "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake --regenerate-during-build -S"/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp" -B"/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp"
+  COMMAND = cd "/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake --regenerate-during-build -S"/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp" -B"/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp"
   DESC = Running CMake to regenerate build system...
   pool = console
   restat = 1
@@ -106,7 +106,7 @@ build CMakeFiles/AsmLab+Target_1 | ${cmake_ninja_workdir}CMakeFiles/AsmLab+Targe
 # Custom command for CMakeFiles/AsmLab+Target_1-complete
 
 build CMakeFiles/AsmLab+Target_1-complete AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-done | ${cmake_ninja_workdir}CMakeFiles/AsmLab+Target_1-complete ${cmake_ninja_workdir}AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-done: CUSTOM_COMMAND AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-install AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-mkdir AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-download AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-update AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-patch AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-configure AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-build AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-install AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-test AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-executes AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-database || AsmLab+Target_1-build AsmLab+Target_1-configure AsmLab+Target_1-database AsmLab+Target_1-executes
-  COMMAND = cd "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -E make_directory "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/CMakeFiles" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -E touch "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/CMakeFiles/AsmLab+Target_1-complete" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -E touch "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-done"
+  COMMAND = cd "/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -E make_directory "/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/CMakeFiles" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -E touch "/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/CMakeFiles/AsmLab+Target_1-complete" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -E touch "/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-done"
   DESC = Completed 'AsmLab+Target_1'
   restat = 1
 
@@ -114,8 +114,8 @@ build CMakeFiles/AsmLab+Target_1-complete AsmLab+Target_1/src/AsmLab+Target_1-st
 #############################################
 # Custom command for AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-build
 
-build AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-build /Users/audreywalstrom/Desktop/Embedded$ systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/out/AsmLab/Target_1/AsmLab.axf | ${cmake_ninja_workdir}AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-build: CUSTOM_COMMAND AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-configure || AsmLab+Target_1-configure
-  COMMAND = cd "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/1" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -E echo "Building CMake target 'AsmLab+Target_1'" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake --build "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/1"
+build AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-build /Users/audreywalstrom/Desktop/Embedded$ systems/ECEN_5803_Project1_Walstrom_Bathgate/out/AsmLab/Target_1/AsmLab.axf | ${cmake_ninja_workdir}AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-build: CUSTOM_COMMAND AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-configure || AsmLab+Target_1-configure
+  COMMAND = cd "/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/1" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -E echo "Building CMake target 'AsmLab+Target_1'" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake --build "/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/1"
   DESC = Performing build step for 'AsmLab+Target_1'
   pool = console
   restat = 1
@@ -125,7 +125,7 @@ build AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-build /Users/aud
 # Custom command for AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-configure
 
 build AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-configure | ${cmake_ninja_workdir}AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-configure: CUSTOM_COMMAND AsmLab+Target_1/tmp/AsmLab+Target_1-cfgcmd.txt AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-patch
-  COMMAND = cd "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/1" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -P "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-configure-.cmake" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -E touch "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-configure"
+  COMMAND = cd "/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/1" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -P "/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-configure-.cmake" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -E touch "/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-configure"
   DESC = Performing configure step for 'AsmLab+Target_1'
   restat = 1
 
@@ -134,7 +134,7 @@ build AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-configure | ${cm
 # Custom command for AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-database
 
 build AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-database | ${cmake_ninja_workdir}AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-database: CUSTOM_COMMAND AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-configure || AsmLab+Target_1-configure
-  COMMAND = cd "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -P "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-database-.cmake"
+  COMMAND = cd "/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -P "/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-database-.cmake"
   DESC = Performing database step for 'AsmLab+Target_1'
   pool = console
 
@@ -143,7 +143,7 @@ build AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-database | ${cma
 # Custom command for AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-download
 
 build AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-download | ${cmake_ninja_workdir}AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-download: CUSTOM_COMMAND AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-source_dirinfo.txt AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-mkdir
-  COMMAND = cd "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -E echo_append && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -E touch "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-download"
+  COMMAND = cd "/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -E echo_append && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -E touch "/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-download"
   DESC = No download step for 'AsmLab+Target_1'
   restat = 1
 
@@ -152,7 +152,7 @@ build AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-download | ${cma
 # Custom command for AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-executes
 
 build AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-executes | ${cmake_ninja_workdir}AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-executes: CUSTOM_COMMAND AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-build || AsmLab+Target_1-build AsmLab+Target_1-configure
-  COMMAND = cd "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -E echo_append && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -E touch "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-executes"
+  COMMAND = cd "/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -E echo_append && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -E touch "/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-executes"
   DESC = No executes step for 'AsmLab+Target_1'
   restat = 1
 
@@ -161,7 +161,7 @@ build AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-executes | ${cma
 # Custom command for AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-install
 
 build AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-install | ${cmake_ninja_workdir}AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-install: CUSTOM_COMMAND AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-build || AsmLab+Target_1-build AsmLab+Target_1-configure AsmLab+Target_1-database AsmLab+Target_1-executes
-  COMMAND = cd "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/1" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -E echo_append
+  COMMAND = cd "/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/1" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -E echo_append
   DESC = No install step for 'AsmLab+Target_1'
 
 
@@ -169,7 +169,7 @@ build AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-install | ${cmak
 # Custom command for AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-mkdir
 
 build AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-mkdir | ${cmake_ninja_workdir}AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-mkdir: CUSTOM_COMMAND
-  COMMAND = cd "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -Dcfgdir= -P "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/AsmLab+Target_1/tmp/AsmLab+Target_1-mkdirs.cmake" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -E touch "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-mkdir"
+  COMMAND = cd "/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -Dcfgdir= -P "/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/tmp/AsmLab+Target_1-mkdirs.cmake" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -E touch "/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-mkdir"
   DESC = Creating directories for 'AsmLab+Target_1'
   restat = 1
 
@@ -178,7 +178,7 @@ build AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-mkdir | ${cmake_
 # Custom command for AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-patch
 
 build AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-patch | ${cmake_ninja_workdir}AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-patch: CUSTOM_COMMAND AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-patch-info.txt AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-update
-  COMMAND = cd "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -E echo_append && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -E touch "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-patch"
+  COMMAND = cd "/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -E echo_append && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -E touch "/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-patch"
   DESC = No patch step for 'AsmLab+Target_1'
   restat = 1
 
@@ -187,7 +187,7 @@ build AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-patch | ${cmake_
 # Custom command for AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-test
 
 build AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-test | ${cmake_ninja_workdir}AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-test: CUSTOM_COMMAND AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-install || AsmLab+Target_1-build AsmLab+Target_1-configure AsmLab+Target_1-database AsmLab+Target_1-executes
-  COMMAND = cd "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/1" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -E echo_append && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -E touch "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-test"
+  COMMAND = cd "/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/1" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -E echo_append && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -E touch "/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-test"
   DESC = No test step for 'AsmLab+Target_1'
   restat = 1
 
@@ -196,7 +196,7 @@ build AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-test | ${cmake_n
 # Custom command for AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-update
 
 build AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-update | ${cmake_ninja_workdir}AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-update: CUSTOM_COMMAND AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-update-info.txt AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-download
-  COMMAND = cd "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -E echo_append && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -E touch "/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-update"
+  COMMAND = cd "/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp" && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -E echo_append && /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake -E touch "/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-update"
   DESC = No update step for 'AsmLab+Target_1'
   restat = 1
 
@@ -233,7 +233,7 @@ build CMakeFiles/AsmLab+Target_1-database | ${cmake_ninja_workdir}CMakeFiles/Asm
 # =============================================================================
 
 #############################################
-# Folder: /Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp
+# Folder: /Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp
 
 build all: phony AsmLab+Target_1
 
@@ -244,14 +244,14 @@ build all: phony AsmLab+Target_1
 #############################################
 # Re-run CMake if any of its inputs changed.
 
-build build.ninja: RERUN_CMAKE | /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/CMakeGenericSystem.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/CMakeInitializeConfigs.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/CMakeSystemSpecificInformation.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/CMakeSystemSpecificInitialize.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/ExternalProject.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/ExternalProject/PatchInfo.txt.in /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/ExternalProject/RepositoryInfo.txt.in /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/ExternalProject/UpdateInfo.txt.in /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/ExternalProject/cfgcmd.txt.in /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/ExternalProject/mkdirs.cmake.in /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/ExternalProject/shared_internal_commands.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/Platform/Darwin-Initialize.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/Platform/Darwin.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/Platform/UnixPaths.cmake AsmLab+Target_1/tmp/AsmLab+Target_1-mkdirs.cmake CMakeCache.txt CMakeFiles/3.31.5/CMakeSystem.cmake CMakeLists.txt roots.cmake
+build build.ninja: RERUN_CMAKE | /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/CMakeDetermineSystem.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/CMakeGenericSystem.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/CMakeInitializeConfigs.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/CMakeNinjaFindMake.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/CMakeSystem.cmake.in /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/CMakeSystemSpecificInformation.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/CMakeSystemSpecificInitialize.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/ExternalProject.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/ExternalProject/PatchInfo.txt.in /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/ExternalProject/RepositoryInfo.txt.in /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/ExternalProject/UpdateInfo.txt.in /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/ExternalProject/cfgcmd.txt.in /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/ExternalProject/mkdirs.cmake.in /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/ExternalProject/shared_internal_commands.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/Platform/Darwin-Initialize.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/Platform/Darwin.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/Platform/UnixPaths.cmake AsmLab+Target_1/tmp/AsmLab+Target_1-mkdirs.cmake CMakeCache.txt CMakeFiles/3.31.5/CMakeSystem.cmake CMakeLists.txt roots.cmake
   pool = console
 
 
 #############################################
 # A missing CMake input file is not an error.
 
-build /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/CMakeGenericSystem.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/CMakeInitializeConfigs.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/CMakeSystemSpecificInformation.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/CMakeSystemSpecificInitialize.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/ExternalProject.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/ExternalProject/PatchInfo.txt.in /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/ExternalProject/RepositoryInfo.txt.in /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/ExternalProject/UpdateInfo.txt.in /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/ExternalProject/cfgcmd.txt.in /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/ExternalProject/mkdirs.cmake.in /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/ExternalProject/shared_internal_commands.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/Platform/Darwin-Initialize.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/Platform/Darwin.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/Platform/UnixPaths.cmake AsmLab+Target_1/tmp/AsmLab+Target_1-mkdirs.cmake CMakeCache.txt CMakeFiles/3.31.5/CMakeSystem.cmake CMakeLists.txt roots.cmake: phony
+build /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/CMakeDetermineSystem.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/CMakeGenericSystem.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/CMakeInitializeConfigs.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/CMakeNinjaFindMake.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/CMakeSystem.cmake.in /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/CMakeSystemSpecificInformation.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/CMakeSystemSpecificInitialize.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/ExternalProject.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/ExternalProject/PatchInfo.txt.in /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/ExternalProject/RepositoryInfo.txt.in /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/ExternalProject/UpdateInfo.txt.in /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/ExternalProject/cfgcmd.txt.in /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/ExternalProject/mkdirs.cmake.in /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/ExternalProject/shared_internal_commands.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/Platform/Darwin-Initialize.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/Platform/Darwin.cmake /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/share/cmake-3.31/Modules/Platform/UnixPaths.cmake AsmLab+Target_1/tmp/AsmLab+Target_1-mkdirs.cmake CMakeCache.txt CMakeFiles/3.31.5/CMakeSystem.cmake CMakeLists.txt roots.cmake: phony
 
 
 #############################################

@@ -23,7 +23,7 @@ rule CUSTOM_COMMAND
 # Rule for re-running cmake.
 
 rule RERUN_CMAKE
-  command = /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake --regenerate-during-build -S"/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp" -B"/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp"
+  command = /Users/audreywalstrom/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/3.31.5/bin/cmake --regenerate-during-build -S"/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp" -B"/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp"
   description = Re-running CMake...
   generator = 1
 

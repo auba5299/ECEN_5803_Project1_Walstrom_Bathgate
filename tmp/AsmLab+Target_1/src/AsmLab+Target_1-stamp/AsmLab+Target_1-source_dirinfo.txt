@@ -4,6 +4,6 @@
 
 method=source_dir
 command=
-source_dir=/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/tmp/AsmLab+Target_1
+source_dir=/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1
 work_dir=
 

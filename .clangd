@@ -1,7 +1,7 @@
 CompileFlags:
   CompilationDatabase: >-
     /Users/audreywalstrom/Desktop/Embedded
-    systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/out/AsmLab/Target_1
+    systems/ECEN_5803_Project1_Walstrom_Bathgate/out/AsmLab/Target_1
   Add:
     - '-D_ILP32=1'
     - '-D_USE_STATIC_INLINE=1'

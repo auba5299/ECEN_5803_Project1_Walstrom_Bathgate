@@ -11,8 +11,8 @@ build-idx:
       configuration: +Target_1
       messages:
         warnings:
-          - file '/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/RTE/Device/STM32F401RETx/startup_stm32f401xe.s' update suggested; merge content from update file, rename update file to base file and remove previous base file
-          - file '/Users/audreywalstrom/Desktop/Embedded systems/Homework/AllHW2Shit/Code1Nucleox2/CPUAsm_lab/RTE/Device/STM32F401RETx/system_stm32f4xx.c' update suggested; merge content from update file, rename update file to base file and remove previous base file
+          - file '/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/RTE/Device/STM32F401RETx/startup_stm32f401xe.s' update suggested; merge content from update file, rename update file to base file and remove previous base file
+          - file '/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/RTE/Device/STM32F401RETx/system_stm32f4xx.c' update suggested; merge content from update file, rename update file to base file and remove previous base file
         info:
           - AsmLab.cbuild-pack.yml - file is already up-to-date
           - AsmLab+Target_1.cbuild-run.yml - file is already up-to-date
