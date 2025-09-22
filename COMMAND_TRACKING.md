@@ -196,6 +196,12 @@ ls -la drivers/
 # Look at existing assembly functions
 grep -A 10 "__attribute__((naked))" main.c
 
+# Add command tracking document to repository
+git add COMMAND_TRACKING.md
+git status
+git commit -m "Add comprehensive command tracking document for Module 1"
+git push origin main
+
 # TODO: Implement sqrt approximation
 # TODO: Create C versions of string functions
 # TODO: Compare memory usage (.map file analysis)
@@ -258,3 +264,45 @@ git reset --hard HEAD  # Reset to last commit (DANGER!)
 ---
 
 *Note: This document will be updated throughout the project as new commands are used. Each significant command or workflow will be documented with context and purpose.*
+
+---
+
+## AI / External Assistance Log
+
+Purpose: track interactions with AI systems (ChatGPT, Claude, Copilot), online forums, or other external helpers used to complete the project. Record prompts verbatim when required by the instructor and include a short summary of how the suggestion was used.
+
+Template for each entry:
+
+```markdown
+- Date: YYYY-MM-DD
+- Tool: (e.g., ChatGPT / Claude / StackOverflow)
+- Prompt (verbatim):
+   > "...paste full prompt here..."
+- Response (short summary or verbatim if required):
+   > "...paste key response or link to full transcript file..."
+- Files changed: list of files modified as a result (e.g., main.c, drivers/adc.c)
+- How used: brief notes on which parts of the response were used verbatim and which were adapted
+- Academic note: whether instructor permission is required / citation included
+```
+
+Example entry (short form):
+
+```markdown
+- Date: 2025-09-22
+- Tool: ChatGPT (OpenAI)
+- Prompt (verbatim):
+   > "Help me add a logging template to COMMAND_TRACKING.md that tracks AI prompts and responses for academic submission."
+- Response (short summary):
+   > Suggested an "AI / External Assistance Log" section with a template and example entry. Recommended storing full transcripts under docs/ai-transcripts/.
+- Files changed: COMMAND_TRACKING.md
+- How used: Template added verbatim; will store full transcripts in docs/ai-transcripts/ when available.
+- Academic note: Instructor requires verbatim prompts and responses for any AI-assisted work; saved transcript as docs/ai-transcripts/2025-09-22-chatgpt-add-template.md
+```
+
+Where to store full transcripts
+- Create a folder `docs/ai-transcripts/` at the repository root. Save full prompt+response pairs there as .md files named with date and tool (example: `2025-09-22-chatgpt-add-template.md`).
+
+Minimal guidance for use
+- Always paste the full prompt and full response if the instructor specifically requests verbatim content.
+- Otherwise include a verbatim prompt, a short summary of the response, and a clear note about what was copied verbatim vs adapted.
+- Cite the tool and date in your submission (e.g., "AI assistance: ChatGPT, 2025-09-22").
