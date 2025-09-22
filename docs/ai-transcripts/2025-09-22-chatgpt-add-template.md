@@ -33,3 +33,25 @@ Response (verbatim):
 I also suggested a brief set of usage guidelines: paste verbatim prompts and responses when explicitly required by the instructor; otherwise, include the verbatim prompt, a short summary of the response, and a note about what was copied verbatim vs adapted. Finally, I recommended including the tool name and date for citation (e.g., "AI assistance: ChatGPT, 2025-09-22")."
 
 Saved-by: assistant
+
+# AI Transcript: Git folder setup for Module1_M1String
+
+Date: 2025-09-22
+Tool: ChatGPT (OpenAI)
+
+Prompt (verbatim):
+"how to do this via git: Module1_M1String/ inc/ c/ asm/ build/ docs/ main.c"
+
+Response (summary):
+Provided git workflow to create folder structure (`mkdir -p`, `.gitkeep`, `git add/commit/push`). 
+
+Files changed:
+- Created Module1_M1String/ tree with subfolders (inc, c, asm, build, docs)
+- Added placeholder files (.gitkeep)
+- Created empty main.c
+
+How used:
+Followed commands to set up folder structure. No assignment code written.
+
+Academic note:
+Administrative assistance only (repo hygiene). No AI involvement in assignment logic or code.
