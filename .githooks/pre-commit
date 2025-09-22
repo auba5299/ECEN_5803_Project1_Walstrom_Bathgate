@@ -1,0 +1,66 @@
+#!/usr/bin/env bash
+# Pre-commit hook to warn (or block) if code changes are committed without an AI transcript.
+# Behavior:
+# - If staged files include code files (.c .h .s .S .asm .cpp .py) or files in drivers/ or src/,
+#   and there is no staged file inside docs/ai-transcripts/, then:
+#   - If STRICT_AI_TRACKING=1 -> block commit (exit 1) with instructions.
+#   - Otherwise -> print a clear warning and allow commit (exit 0).
+
+set -euo pipefail
+
+# Get staged files
+STAGED_FILES=$(git diff --cached --name-only --diff-filter=ACM)
+if [ -z "$STAGED_FILES" ]; then
+  exit 0
+fi
+
+# Patterns considered "code changes" that should have transcripts
+code_pattern='\.(c|h|s|S|asm|cpp|py)$'
+important_path_pattern='^(drivers/|src/|main.c|stm32)'
+
+has_code_changes=0
+while IFS= read -r file; do
+  if [[ "$file" =~ $code_pattern ]] || [[ "$file" =~ $important_path_pattern ]]; then
+    has_code_changes=1
+    break
+  fi
+done <<< "$STAGED_FILES"
+
+if [ "$has_code_changes" -eq 0 ]; then
+  exit 0
+fi
+
+# Check for staged transcript files
+has_transcript=0
+while IFS= read -r file; do
+  if [[ "$file" == docs/ai-transcripts/* ]]; then
+    has_transcript=1
+    break
+  fi
+done <<< "$STAGED_FILES"
+
+if [ "$has_transcript" -eq 1 ]; then
+  exit 0
+fi
+
+echo
+echo "=================== AI Transcript Check ==================="
+echo "It looks like you're committing code changes but no AI transcript file is staged."
+echo "Recommended action: create a transcript in docs/ai-transcripts/ (use ./scripts/new-transcript.sh)"
+echo
+echo "Quick steps:"
+echo "  ./scripts/new-transcript.sh <tool> <short-title>"
+echo "  # paste verbatim prompt/response into the new file"
+echo "  git add docs/ai-transcripts/<file>.md"
+echo "  git commit --amend --no-edit" 
+echo
+if [ "${STRICT_AI_TRACKING:-0}" = "1" ]; then
+  echo "STRICT_AI_TRACKING=1 set -> blocking the commit until a transcript is added."
+  echo "If you intentionally want to proceed without a transcript, unset STRICT_AI_TRACKING."
+  exit 1
+else
+  echo "Warning only: commit will proceed. To enforce blocking behavior set: export STRICT_AI_TRACKING=1"
+  echo "==========================================================="
+  echo
+  exit 0
+fi
