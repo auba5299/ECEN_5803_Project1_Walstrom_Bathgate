@@ -1,0 +1,3 @@
+For this project you will write an assembly code subroutine to approximate the square root of an argument using
+the bisection method (see following Wikipedia article for details: http://en.wikipedia.org/wiki/Bisection_method).
+All math is done with integers, so the resulting square root will also be an integer.
