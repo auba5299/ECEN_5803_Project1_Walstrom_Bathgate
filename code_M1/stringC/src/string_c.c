@@ -1,0 +1,1 @@
+//Write string copy stuff here

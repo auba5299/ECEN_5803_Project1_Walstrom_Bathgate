@@ -4,12 +4,14 @@ project:
     - pack: Keil::STM32F4xx_DFP@^2.14.0
     - pack: ARM::CMSIS-NN@^4.0.0
     - pack: ARM::CMSIS-DSP@^1.10.1
+
   setups:
     - setup: Options for Target_1
       processor:
         fpu: sp
       add-path:
         - drivers
+        - code_M1/stringC/inc            # <- so #include "string_c.h" works
       debug: "on"
       misc:
         - C:
@@ -39,7 +41,8 @@ project:
           ASM:
             - -masm=auto
           Link:
-            - --map
+            # Arm armlink: write linker map to your module folder
+            - --list=code_M1/stringC/build/stringC.map
             - --load_addr_map_info
             - --xref
             - --callgraph
@@ -51,12 +54,15 @@ project:
             - --strict
             - --summary_stderr
             - --info summarysizes
+
   linker:
     - script: AsmLab_Target_1.sct
+
   groups:
     - group: src
       files:
         - file: src/main.c
+
     - group: drivers
       files:
         - file: drivers/adc.c
@@ -82,6 +88,13 @@ project:
         - file: drivers/timer.h
         - file: drivers/uart.c
         - file: drivers/uart.h
+
+    - group: StringC
+      files:
+        - file: code_M1/stringC/src/string_c.c   # <- your C implementation
+
   components:
     - component: ARM::CMSIS:CORE
     - component: Keil::Device:Startup
+   # - component: Keil::Device:STM32F407VG
+    
