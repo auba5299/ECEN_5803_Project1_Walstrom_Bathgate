@@ -55,3 +55,4 @@ Followed commands to set up folder structure. No assignment code written.
 
 Academic note:
 Administrative assistance only (repo hygiene). No AI involvement in assignment logic or code.
+

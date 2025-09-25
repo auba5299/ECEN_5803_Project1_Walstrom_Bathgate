@@ -36,6 +36,9 @@ add_library(${CONTEXT}_GLOBAL INTERFACE)
 
 # Includes
 target_include_directories(${CONTEXT} PUBLIC
+  $<$<COMPILE_LANGUAGE:C,CXX>:
+    "${SOLUTION_ROOT}/code_M1/stringC/inc"
+  >
   "${SOLUTION_ROOT}/RTE/_Target_1"
   "${CMSIS_PACK_ROOT}/ARM/CMSIS/5.9.0/CMSIS/Core/Include"
   "${CMSIS_PACK_ROOT}/Keil/STM32F4xx_DFP/2.17.1/Drivers/CMSIS/Device/ST/STM32F4xx/Include"
@@ -103,6 +106,7 @@ include("components.cmake")
 target_link_libraries(${CONTEXT} PUBLIC
   Group_src
   Group_drivers
+  Group_StringC
   ARM_CMSIS_CORE_5_6_0
   Keil_Device_Startup_2_6_3
 )
@@ -111,7 +115,7 @@ target_link_libraries(${CONTEXT} PUBLIC
 target_link_options(${CONTEXT} PUBLIC
   "SHELL:${LD_CPU}"
   "SHELL:${_LS}\"${LD_SCRIPT_PP}\""
-  "SHELL:--map"
+  "SHELL:--list=code_M1/stringC/build/stringC.map"
   "SHELL:--load_addr_map_info"
   "SHELL:--xref"
   "SHELL:--callgraph"

@@ -52,3 +52,24 @@ target_compile_options(Group_drivers PUBLIC
 target_link_libraries(Group_drivers PUBLIC
   Group_drivers_ABSTRACTIONS
 )
+
+# group StringC
+add_library(Group_StringC OBJECT
+  "${SOLUTION_ROOT}/code_M1/stringC/src/string_c.c"
+)
+target_include_directories(Group_StringC PUBLIC
+  $<TARGET_PROPERTY:${CONTEXT},INTERFACE_INCLUDE_DIRECTORIES>
+)
+target_compile_definitions(Group_StringC PUBLIC
+  $<TARGET_PROPERTY:${CONTEXT},INTERFACE_COMPILE_DEFINITIONS>
+)
+add_library(Group_StringC_ABSTRACTIONS INTERFACE)
+target_link_libraries(Group_StringC_ABSTRACTIONS INTERFACE
+  ${CONTEXT}_ABSTRACTIONS
+)
+target_compile_options(Group_StringC PUBLIC
+  $<TARGET_PROPERTY:${CONTEXT},INTERFACE_COMPILE_OPTIONS>
+)
+target_link_libraries(Group_StringC PUBLIC
+  Group_StringC_ABSTRACTIONS
+)

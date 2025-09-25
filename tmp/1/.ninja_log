@@ -1,3 +1,34 @@
 # ninja log v6
-1	16	1758571752290616494	CMakeFiles/database	59d9483e365a9175
-1	16	1758571752290616494	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/1/CMakeFiles/database	59d9483e365a9175
+1	14	1758758871351680612	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/1/CMakeFiles/database	59d9483e365a9175
+1	14	1758758871351680612	CMakeFiles/database	59d9483e365a9175
+1	264	1758758890269361442	CMakeFiles/Group_drivers.dir/Users/audreywalstrom/Desktop/Embedded_systems/ECEN_5803_Project1_Walstrom_Bathgate/drivers/i2c.o	3fc1455d92739d5e
+6	263	1758758890273770505	CMakeFiles/Group_drivers.dir/Users/audreywalstrom/Desktop/Embedded_systems/ECEN_5803_Project1_Walstrom_Bathgate/drivers/timer.o	14d14f790afe3f38
+1	263	1758758890268783944	CMakeFiles/Group_src.dir/Users/audreywalstrom/Desktop/Embedded_systems/ECEN_5803_Project1_Walstrom_Bathgate/src/main.o	4d3b378976356bd7
+3	262	1758758890270674727	CMakeFiles/Group_drivers.dir/Users/audreywalstrom/Desktop/Embedded_systems/ECEN_5803_Project1_Walstrom_Bathgate/drivers/stm32f4xx_gpio.o	40a9392dbb315321
+1	259	1758758890269145484	CMakeFiles/Group_drivers.dir/Users/audreywalstrom/Desktop/Embedded_systems/ECEN_5803_Project1_Walstrom_Bathgate/drivers/comparator.o	c051d664c29aaf31
+259	310	1758758890527020123	CMakeFiles/Group_StringC.dir/Users/audreywalstrom/Desktop/Embedded_systems/ECEN_5803_Project1_Walstrom_Bathgate/code_M1/stringC/src/string_c.o	7de3ed85d1189c13
+686	801	1758750593378229004	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/out/AsmLab/Target_1/AsmLab.axf	dbf18a8c6dd815cd
+1	269	1758758890269462483	CMakeFiles/Group_drivers.dir/Users/audreywalstrom/Desktop/Embedded_systems/ECEN_5803_Project1_Walstrom_Bathgate/drivers/stm32f4xx_adc.o	c8ede1631c52653f
+7	264	1758758890275360165	CMakeFiles/Group_drivers.dir/Users/audreywalstrom/Desktop/Embedded_systems/ECEN_5803_Project1_Walstrom_Bathgate/drivers/uart.o	e3b853b8373a9de2
+1	409	1758759426911982536	build.ninja	ce82336df8db523e
+5	269	1758758890273363799	CMakeFiles/Group_drivers.dir/Users/audreywalstrom/Desktop/Embedded_systems/ECEN_5803_Project1_Walstrom_Bathgate/drivers/stm32f4xx_usart.o	fdfaf4024a498504
+4	278	1758758890272696177	CMakeFiles/Group_drivers.dir/Users/audreywalstrom/Desktop/Embedded_systems/ECEN_5803_Project1_Walstrom_Bathgate/drivers/stm32f4xx_i2c.o	a26bc74b9472ee6a
+5	274	1758758890273088258	CMakeFiles/Group_drivers.dir/Users/audreywalstrom/Desktop/Embedded_systems/ECEN_5803_Project1_Walstrom_Bathgate/drivers/stm32f4xx_rcc.o	906490129586fa9a
+373	686	1758750593065190502	CMakeFiles/Keil_Device_Startup_2_6_3.dir/Users/audreywalstrom/Desktop/Embedded_systems/ECEN_5803_Project1_Walstrom_Bathgate/RTE/Device/STM32F401RETx/startup_stm32f401xe.o	cfd27a615c181900
+1	302	1758758890269020860	CMakeFiles/Group_drivers.dir/Users/audreywalstrom/Desktop/Embedded_systems/ECEN_5803_Project1_Walstrom_Bathgate/drivers/adc.o	6d0d460d8a0d6e2e
+262	335	1758758890529655236	CMakeFiles/Keil_Device_Startup_2_6_3.dir/Users/audreywalstrom/Desktop/Embedded_systems/ECEN_5803_Project1_Walstrom_Bathgate/RTE/Device/STM32F401RETx/system_stm32f4xx.o	7270344b52dcedca
+1	277	1758758890269253442	CMakeFiles/Group_drivers.dir/Users/audreywalstrom/Desktop/Embedded_systems/ECEN_5803_Project1_Walstrom_Bathgate/drivers/gpio.o	bcfd8f42f44073ba
+1	405	1758759426911982536	build.ninja	ce82336df8db523e
+0	17	1758759426915868601	CMakeFiles/database	59d9483e365a9175
+0	17	1758759426915868601	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/1/CMakeFiles/database	59d9483e365a9175
+0	14	1758759427455458230	CMakeFiles/database	59d9483e365a9175
+0	14	1758759427455458230	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/1/CMakeFiles/database	59d9483e365a9175
+0	13	1758759450055904939	CMakeFiles/database	59d9483e365a9175
+0	13	1758759450055904939	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/1/CMakeFiles/database	59d9483e365a9175
+1	104	1758759487975607116	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/out/AsmLab/Target_1/AsmLab.axf	30bf99feaf233e7d
+0	16	1758759488099282271	CMakeFiles/database	59d9483e365a9175
+0	16	1758759488099282271	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/1/CMakeFiles/database	59d9483e365a9175
+0	13	1758759496439291526	CMakeFiles/database	59d9483e365a9175
+0	13	1758759496439291526	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/1/CMakeFiles/database	59d9483e365a9175
+0	14	1758761251874402046	CMakeFiles/database	59d9483e365a9175
+0	14	1758761251874402046	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/1/CMakeFiles/database	59d9483e365a9175
