@@ -1,7 +1,6 @@
 build-idx:
   generated-by: csolution version 2.11.0
   csolution: AsmLab.csolution.yml
-  cbuild-run: out/AsmLab+Target_1.cbuild-run.yml
   tmpdir: tmp
   cprojects:
     - cproject: AsmLab.cproject.yml
@@ -15,7 +14,6 @@ build-idx:
           - file '/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/RTE/Device/STM32F401RETx/system_stm32f4xx.c' update suggested; merge content from update file, rename update file to base file and remove previous base file
         info:
           - AsmLab.cbuild-pack.yml - file is already up-to-date
-          - AsmLab+Target_1.cbuild-run.yml - file is already up-to-date
           - AsmLab+Target_1.cbuild.yml - file is already up-to-date
       packs-unused:
         - pack: ARM::CMSIS-DSP@1.16.2

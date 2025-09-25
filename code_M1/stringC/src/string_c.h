@@ -14,3 +14,4 @@ void my_capitalize(char *str);
 #endif
 
 #endif /* STRING_C_H */
+
