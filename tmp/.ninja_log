@@ -1,39 +1,26 @@
 # ninja log v6
-818	836	1758750593511419030	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-executes	870010ef36b1e04b
-183	203	1758759488160051000	CMakeFiles/AsmLab+Target_1-complete	1d80b39b0c56560b
-183	203	1758759488160051000	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/CMakeFiles/AsmLab+Target_1-complete	1d80b39b0c56560b
-168	183	1758759488139483000	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-test	a6e80caea24c3b88
-1	16	1758571751656437681	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-mkdir	76627a2516e1e560
-183	203	1758759488160051000	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-done	1d80b39b0c56560b
-32	45	1758571751685211960	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-update	665ce2a1dbcde072
-0	122	1758759487957557905	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-build	7a2ec4025e24a04c
-0	122	1758759487957557905	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/out/AsmLab/Target_1/AsmLab.axf	7a2ec4025e24a04c
-159	168	1758759488116358320	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-install	1c9181de31242db9
-1	30	1758759496423865554	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-database	422c35b92ecfa4f9
-45	57	1758571751697589038	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-patch	d85cb6100585631c
-32	45	1758571751685211960	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-update	665ce2a1dbcde072
-1	16	1758571751656437681	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-mkdir	76627a2516e1e560
-45	57	1758571751697589038	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-patch	d85cb6100585631c
-57	632	1758571752272949501	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-configure	b419c7637f202a96
-818	836	1758750593511419030	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-executes	870010ef36b1e04b
-168	183	1758759488139483000	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-test	a6e80caea24c3b88
-16	32	1758571751672305716	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-download	189f2349e3e40eed
-0	122	1758759487957557905	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-build	7a2ec4025e24a04c
-16	32	1758571751672305716	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-download	189f2349e3e40eed
-183	203	1758759488160051000	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-done	1d80b39b0c56560b
-57	632	1758571752272949501	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-configure	b419c7637f202a96
-1	30	1758759496423865554	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-database	422c35b92ecfa4f9
-159	168	1758759488116358320	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-install	1c9181de31242db9
-0	18	1758761251836595175	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-build	7a2ec4025e24a04c
-0	18	1758761251836595175	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/out/AsmLab/Target_1/AsmLab.axf	7a2ec4025e24a04c
-0	18	1758761251836595175	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-build	7a2ec4025e24a04c
-21	54	1758761251857359158	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-database	422c35b92ecfa4f9
-21	54	1758761251857359158	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-database	422c35b92ecfa4f9
-54	61	1758761251890029804	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-install	1c9181de31242db9
-54	61	1758761251890029804	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-install	1c9181de31242db9
-61	74	1758761251910258000	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-test	a6e80caea24c3b88
-61	74	1758761251910258000	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-test	a6e80caea24c3b88
-74	94	1758761251929453000	CMakeFiles/AsmLab+Target_1-complete	1d80b39b0c56560b
-74	94	1758761251929453000	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-done	1d80b39b0c56560b
-74	94	1758761251929453000	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/CMakeFiles/AsmLab+Target_1-complete	1d80b39b0c56560b
-74	94	1758761251929453000	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-done	1d80b39b0c56560b
+61	1020	1758781718757336431	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-configure	b419c7637f202a96
+61	1020	1758781718757336431	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-configure	b419c7637f202a96
+34	48	1758781717785756754	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-update	665ce2a1dbcde072
+48	61	1758781717799125780	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-patch	d85cb6100585631c
+1	19	1758781717755762738	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-mkdir	76627a2516e1e560
+34	48	1758781717785756754	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-update	665ce2a1dbcde072
+19	34	1758781717771638862	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-download	189f2349e3e40eed
+19	34	1758781717771638862	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-download	189f2349e3e40eed
+48	61	1758781717799125780	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-patch	d85cb6100585631c
+1	19	1758781717755762738	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-mkdir	76627a2516e1e560
+1	456	1758782270697139756	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-build	7a2ec4025e24a04c
+1	456	1758782270697139756	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/out/AsmLab/Target_1/AsmLab.axf	7a2ec4025e24a04c
+1	456	1758782270697139756	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-build	7a2ec4025e24a04c
+457	473	1758782271168610517	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-executes	870010ef36b1e04b
+457	473	1758782271168610517	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-executes	870010ef36b1e04b
+456	493	1758782271152696643	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-database	422c35b92ecfa4f9
+456	493	1758782271152696643	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-database	422c35b92ecfa4f9
+493	502	1758782271189132133	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-install	1c9181de31242db9
+493	502	1758782271189132133	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-install	1c9181de31242db9
+502	517	1758782271212946131	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-test	a6e80caea24c3b88
+502	517	1758782271212946131	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-test	a6e80caea24c3b88
+517	538	1758782271234067115	CMakeFiles/AsmLab+Target_1-complete	1d80b39b0c56560b
+517	538	1758782271234067115	AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-done	1d80b39b0c56560b
+517	538	1758782271234067115	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/CMakeFiles/AsmLab+Target_1-complete	1d80b39b0c56560b
+517	538	1758782271234067115	/Users/audreywalstrom/Desktop/Embedded systems/ECEN_5803_Project1_Walstrom_Bathgate/tmp/AsmLab+Target_1/src/AsmLab+Target_1-stamp/AsmLab+Target_1-done	1d80b39b0c56560b

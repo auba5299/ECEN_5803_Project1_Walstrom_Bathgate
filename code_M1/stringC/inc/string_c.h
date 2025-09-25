@@ -1,12 +1,9 @@
-// string_c.h
-// Header for C string copy function (Module 1)
-
-// This is just a *declaration* (the business card).
-// The actual function will be defined in string_c.c
-
-#ifndef STRING_C_H   // include guard start
+// string_c.h — declarations for Module 1 string helpers
+#ifndef STRING_C_H
 #define STRING_C_H
 
 void my_strcpy(char *dst, const char *src);
+void my_capitalize(char *str);
 
-#endif // STRING_C_H
+#endif
+// STRING_C_H

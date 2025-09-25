@@ -30,7 +30,8 @@
             "program": "${command:arm-debugger.getApplicationFile}",
             "cmsisPack": "${command:cmsis-csolution.getTargetPack}",
             "deviceName": "${command:cmsis-csolution.getDeviceName}",
-            "processorName": "${command:cmsis-csolution.getProcessorName}"
+            "processorName": "${command:cmsis-csolution.getProcessorName}",
+
         },
         {
             "cwd": "${workspaceFolder}",
