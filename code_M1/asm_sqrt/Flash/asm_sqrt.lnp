@@ -1,0 +1,12 @@
+--cpu=Cortex-M4.fp.sp
+".\flash\asm_sqrt.o"
+".\flash\my_sqrt.o"
+".\flash\stdout_usart.o"
+".\flash\sys_tick.o"
+".\flash\retarget_io.o"
+".\flash\startup_stm32f401xe.o"
+".\flash\system_stm32f4xx.o"
+--library_type=microlib --strict --scatter ".\Flash\asm_sqrt.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\Flash\asm_sqrt.map" -o .\Flash\asm_sqrt.axf
