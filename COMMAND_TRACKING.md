@@ -320,3 +320,66 @@ Required checklist for each AI transcript
 
 Mandatory policy note
 - If your instructor requires verbatim prompts and responses, save both in `docs/ai-transcripts/` and reference the transcript file in `COMMAND_TRACKING.md`. Failure to include verbatim prompts when requested may violate course policy.
+
+# AI Assistance Transcript  
+**Date:** 2025-09-25  
+**Tool:** ChatGPT (OpenAI)  
+**Context:** ECEN 5803 Project 1 — Module 1 StringC integration, debugging in VS Code with Keil CMSIS packs  
+
+---
+
+## Prompt & Response Highlights
+
+### Prompt 1
+> "i have the nucleo here. should i test with board"
+
+**Response (summary):**  
+Advised confirming build success in VS Code before flashing to the Nucleo board. Suggested testing on hardware once compilation succeeds to validate semihosting/debugger configuration.  
+
+---
+
+### Prompt 2
+> "wait...is it stopping at main? ... Waiting for execution to stop at: main"
+
+**Response (summary):**  
+Explained that the CMSIS/Keil debugger is configured to auto-break at `main()` by default, which is expected. Clarified that this does not mean a runtime crash — execution halts at main to allow inspection.  
+
+---
+
+### Prompt 3
+> "i need to revert changes I made in VS code"
+
+**Response (summary):**  
+Walked through Git recovery options:  
+- Use `git log` to identify last good commit  
+- Use `git reset --hard <commit>` to reset  
+- Use `git checkout -- <file>` to restore specific files  
+
+---
+
+### Prompt 4
+> "ok. i'm back to this ... semihosting enabled automatically ... please help solve the semihosting issue"
+
+**Response (summary):**  
+Explained semihosting auto-enables when `printf`/I/O stubs are detected. Suggested either:  
+- Retargeting I/O (e.g., `retarget_nosemihost.c` with `fputc`)  
+- Or disabling semihosting in the `.dbgconf` file.  
+Goal: avoid hangs due to missing semihosting handler.  
+
+---
+
+### Prompt 5
+> "Error: L6200E: Symbol my_strcpy multiply defined (by string_c.o and main.o)."
+
+**Response (summary):**  
+Clarified that the error occurred because assembly versions of `my_strcpy`/`my_capitalize` were defined in both `main.c` and `string_c.c`. Recommended keeping them only in `string_c.c` and declaring them in `string_c.h` for use in `main.c`.  
+
+---
+
+### Prompt 6
+> "can you turn this assembly code into c: ..."
+
+**Response (summary):**  
+Translated `my_strcpy` and `my_capitalize` from ARM assembly to equivalent C implementations, preserving logic:
+- `my_strcpy`: manual loop copying bytes until `\0`.  
+

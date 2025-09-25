@@ -23,3 +23,5 @@ The following memory summary comes from the linker map file, showing that the pr
 - Built on macOS using the **Keil/Arm CMSIS-Toolbox** extension in VS Code.  
 - Output map file saved to: `code_M1/stringC/build/stringC.map`.  
 - This README provides provenance: confirms Audrey’s portion compiled successfully and integrates into the main project structure.
+
+stringC portions have been tested on hardware.
