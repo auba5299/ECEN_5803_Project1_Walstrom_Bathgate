@@ -2,6 +2,10 @@
 /Objects/
 /out/
 /tmp/
+*.axf
+*.map
+*.o
+*.d
 
 # Keil/ARM build caches
 /out/AsmLab/Target_1/.cache/
