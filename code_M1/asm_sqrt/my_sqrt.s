@@ -1,32 +1,49 @@
- // Name:    my_sqrt.s
- // Purpose: Perform an efficient square root on any 32 bit unsigned number. 
- // Author: Austin Bathgate
- // Last Date Modified: 2025-09-22
-
-//ASSEMBLY STRUCTURE BRIEF
- // This file contains a pure assembly square root function using the bisectional method. It primarily uses 
- // RAM to prioritize speed at the cost of using 6 registers (r0-r5). r0-r3 are handles by the compiler using 
- // AAPCS (Arm Procedure Call Standard) but r4-r5 must be pushed to te stack prior to function entry and popped
- // off the stack before return. 
-//REGISTER STRUCTURE
- // Until function return, the foillowing register stack is used:
- // 		r0: value - the single 32 bit unsigned argument passed to find the square root of
- //		r1: square - intermediate variable which is square of the midpoint
- //		r2: ans - best estimate of square root, becomes the return value for all cases except a direct equaity
- //		r3: low - low side estimate of the square root
- //		r4: high - high side estimaete of the square root
- //		r5: mid - middlepoint estimate of the square root, becomes return on direct equality case
-//FUNCTIONAL BRIEF
- // Here a integer square root is found from any 32 bit unsigned number. The function estimates the value between the 
- // highest square root (2^16) of a 32 bit number and 0. It will estimate a middle point and return on direct equality, or on nest estimate.
- // From the function flow the 2 exit conditions are direct equality or when the lower bound passed the upper bound. Note that using this bisectional
- // method, the value returned will alway be the integer component (i.e. round down to closest whole number approximation).
-//RESOURCES 
- // This function is based on the standard bisectional approach and slightly differes in exit condition from that in the example. Instead of having a
- // done variable I handle the equality case with outputting mid directly. Spent quite some time reading up on assembly so hopefully this is done well. 
- //NOTE: .s is not .asm, some other convention:(
-//C-Transfer Notes
- // Declare as a unsigned I/O when declaring in c for proper bounds, uint_32 is best
+/**
+ * @file    my_sqrt.s
+ * @brief   Efficient integer square root using bisectional method (pure assembly).
+ * @author  Austin Bathgate
+ * @date    2025-09-22
+ * 
+ * @details
+ * This file implements a pure ARM assembly routine to compute the integer square root
+ * of any 32-bit unsigned value using the bisectional method. The algorithm prioritizes
+ * speed by operating entirely in registers and RAM, using six registers (r0–r5).
+ * 
+ * Registers r0–r3 are managed by the compiler under AAPCS (Arm Procedure Call Standard),
+ * while r4 and r5 must be manually pushed to the stack before function entry and popped
+ * before return.
+ * 
+ * @par Register Usage
+ * - r0: value — input argument (32-bit unsigned integer)
+ * - r1: square — square of the midpoint
+ * - r2: ans — best estimate of square root (returned unless exact match)
+ * - r3: low — lower bound of search range
+ * - r4: high — upper bound of search range
+ * - r5: mid — midpoint estimate (returned on exact match)
+ * 
+ * @par Functional Overview
+ * The function searches between 0 and 2^16 (maximum square root of a 32-bit value),
+ * estimating a midpoint and comparing its square to the input. It exits either on:
+ * - Direct equality (returns `mid`)
+ * - Lower bound exceeding upper bound (returns `ans`)
+ * 
+ * The result is always the integer component of the square root (i.e., rounded down).
+ * 
+ * @note
+ * This implementation avoids using a `done` flag by directly returning `mid` on equality.
+ * It differs slightly from textbook examples in its exit condition handling.
+ * 
+ * @par Resources
+ * Based on standard bisectional square root algorithms, adapted for ARM assembly.
+ * Written with reference to AAPCS and STM32F4 register conventions.
+ * 
+ * @par C Integration Notes
+ * Declare this function in C as:
+ * ```c
+ * uint32_t my_sqrt(uint32_t value);
+ * ```
+ * to ensure proper bounds and calling convention.
+ */
 //SETUP
 .syntax unified 			//unify thumb and arm instructions into unified assembly syntax
 .thumb						//use thumb instruction set (m4 thumb only)

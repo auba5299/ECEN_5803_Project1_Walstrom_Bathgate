@@ -1,10 +1,21 @@
-/*-----------------------------------------------------------------------------
- * Name:    stdout_USART.c
- * Purpose: STDOUT USART Template
- * Rev.:    1.0.0
- *-----------------------------------------------------------------------------*/
+/**-----------------------------------------------------------------------------
+ * @file  		stdout_USART.c
+ * @brief 		STDOUT USART Template
+ * @version   1.0.0
+ * @brief 		Standard USART template from Keil used for example UART2 setup. To be analyzed fully in future before
+ * 						we begin a UART module but I understand the basics. 
+ * @details   Simply sets up UART2 for 115200-8-N-1 operation and redefines the 
+ * 						system putchar function (In tendem with ARM compiler file retarget_io.c (Copyright ARM 2013-2025)) provided with compiler
+ * 						set to user mode. Note that output is handled here, but input is not yet remapped or used on UART2. 
+ * @note 			For this to work, you must in "Manage Run Time Environment" -> "Compiler" -> "I/O" -> "STDOUT" ensure the checkbox is selected
+ *						and the dropdown is set to "User". 
+ *            There is no associated header for thsi file. 
+ * @author    Austin Bathgate - for modifications, headers, and comments
+ * @date 			9/22/2025
+ * @copyright 2013 - 2022 ARM LIMITED
+*/
 
-/* Copyright (c) 2013 - 2022 ARM LIMITED
+/* @copyright 2013 - 2022 ARM LIMITED
 
    All rights reserved.
    Redistribution and use in source and binary forms, with or without
@@ -58,11 +69,7 @@
 #define USARTx  USART2
 
 
-/**
-  Initialize stdout
-
-  \return          0 on success, or -1 on error.
-*/
+//INITIALIZATION FUNCTION FOR UART2
 int stdout_init (void) {
 
 #ifdef RTE_Compiler_IO_STDOUT_User
@@ -87,18 +94,15 @@ int stdout_init (void) {
 }
 
 
-/**
-  Put a character to the stdout
-
-  \param[in]   ch  Character to output
-  \return          The character written, or -1 on write error.
+//PUTCHAR REMAPPING FUNCTION
+/*This below is the printf link! It corresponds to the user setting to allow this rerouting to UART2
+ * The system printf call handles creating a buffer to use with this
 */
-//This below is the printf link! It corresponds to the user setting to allow this rerouting to UART2
 int stdout_putchar (int ch) {
 
 #ifdef RTE_Compiler_IO_STDOUT_User
-  while (!(USARTx->SR & 0x0080));
-  USARTx->DR = (ch & 0xFF);
+  while (!(USARTx->SR & 0x0080));	//wait for transmit buffer to be empty
+  USARTx->DR = (ch & 0xFF);				//buffer empty? Send char
 #endif
   return (ch);
 }

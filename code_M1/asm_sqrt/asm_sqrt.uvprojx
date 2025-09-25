@@ -409,6 +409,11 @@
               <FileType>5</FileType>
               <FilePath>.\sys_tick.h</FilePath>
             </File>
+            <File>
+              <FileName>stdout_USART.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\stdout_USART.h</FilePath>
+            </File>
           </Files>
         </Group>
         <Group>
@@ -834,6 +839,11 @@
               <FileName>sys_tick.h</FileName>
               <FileType>5</FileType>
               <FilePath>.\sys_tick.h</FilePath>
+            </File>
+            <File>
+              <FileName>stdout_USART.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\stdout_USART.h</FilePath>
             </File>
           </Files>
         </Group>
